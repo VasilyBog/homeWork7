@@ -9,8 +9,8 @@ public class Main {
                 firstFriday = firstFriday + 7;
             }
         }
-        //Exercise 2
-        System.out.println("***Задача 2***");
+        //Exercise 2.1
+        System.out.println("***Задача 2.1***");
         int dist = 0;
         int distLeft;
         do {
@@ -20,9 +20,18 @@ public class Main {
                 System.out.println("Держитесь! Осталось" + distLeft + " метров.");
             }
         } while (dist <= 42195);
-
-        //Exercise 3
-        System.out.println("***Задача 3***");
+        //Exercise 2.2
+        System.out.println("***Задача 2.2***");
+        dist = 0;
+        for ( ; dist <= 42195; ) {
+            dist++;
+            if (dist % 500 == 0) {
+                distLeft = 42195 - dist;
+                System.out.println("Держитесь! Осталось" + distLeft + " метров.");
+            }
+        }
+        //Exercise 3.1
+        System.out.println("***Задача 3.1***");
         int Balance = 1500;
         int CurrentDay = 0;
         System.out.println("Ваш депозит: " + Balance);
@@ -36,7 +45,8 @@ public class Main {
             //System.out.println("Текущий баланс: " + Balance + ", текущий день " + CurrentDay);
         }
         System.out.println("Депозита хватит на: " + CurrentDay + " дней парковки.");
-        //Exercise 3b
+        //Exercise 3.2
+        System.out.println("***Задача 3.2***");
         Balance = 1500;
         CurrentDay = 0;
         System.out.println("Ваш депозит: " + Balance);
